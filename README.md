@@ -3,9 +3,9 @@
 
 This repository automatically updates itself every day at 12:00 PM Nairobi Time to keep my GitHub contribution streak alive.
 
-## 📅 Quote for 2026-12-07
+## 📅 Quote for 2026-12-08
 
-> "A moment of patience in a moment of anger prevents a thousand moments of regret." — **Ali ibn Abi Talib (R.A)**
+> "I Know Of Only One Duty, And That Is To Love." — **Albert Camus**
 
 ---
 *Last updated automatically by GitHub Actions.*
