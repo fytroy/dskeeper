@@ -3,9 +3,9 @@
 
 This repository automatically updates itself every day at 12:00 PM Nairobi Time to keep my GitHub contribution streak alive.
 
-## 📅 Quote for 2026-12-08
+## 📅 Quote for 2026-12-09
 
-> "I Know Of Only One Duty, And That Is To Love." — **Albert Camus**
+> "A hopeless man sees difficulties in every chance, but a hopeful person sees chances in every difficulty." — **Ali ibn Abi Talib (R.A)**
 
 ---
 *Last updated automatically by GitHub Actions.*
