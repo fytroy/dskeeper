@@ -3,9 +3,9 @@
 
 This repository automatically updates itself every day at 12:00 PM Nairobi Time to keep my GitHub contribution streak alive.
 
-## 📅 Quote for 2026-12-12
+## 📅 Quote for 2026-12-13
 
-> "The Way To Get Started Is To Quit Talking And Begin Doing." — **Walt Disney**
+> "Love Begins By Taking Care Of The Closest Ones - The Ones At Home." — **Mother Teresa**
 
 ---
 *Last updated automatically by GitHub Actions.*
