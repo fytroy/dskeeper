@@ -3,9 +3,9 @@
 
 This repository automatically updates itself every day at 12:00 PM Nairobi Time to keep my GitHub contribution streak alive.
 
-## 📅 Quote for 2026-12-14
+## 📅 Quote for 2026-12-15
 
-> "I have lived on the lip of insanity, wanting to know reasons, knocking on a door. It opens. I've been knocking from the inside." — **Rumi**
+> "I once had a thousand desires. But in my one desire to know you, all else melted away." — **Rumi**
 
 ---
 *Last updated automatically by GitHub Actions.*
