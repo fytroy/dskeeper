@@ -3,9 +3,9 @@
 
 This repository automatically updates itself every day at 12:00 PM Nairobi Time to keep my GitHub contribution streak alive.
 
-## 📅 Quote for 2026-12-16
+## 📅 Quote for 2026-12-17
 
-> "O Love, O pure deep Love, be here, be now, be all..." — **Rumi**
+> "I'm most proud of my family." — **Muhammad Ali**
 
 ---
 *Last updated automatically by GitHub Actions.*
