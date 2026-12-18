@@ -3,9 +3,9 @@
 
 This repository automatically updates itself every day at 12:00 PM Nairobi Time to keep my GitHub contribution streak alive.
 
-## 📅 Quote for 2026-12-17
+## 📅 Quote for 2026-12-18
 
-> "I'm most proud of my family." — **Muhammad Ali**
+> "Those who cannot work with their hearts achieve but a hollow, half-hearted success that breeds bitterness all around." — **Abdul Kalam**
 
 ---
 *Last updated automatically by GitHub Actions.*
