@@ -3,9 +3,9 @@
 
 This repository automatically updates itself every day at 12:00 PM Nairobi Time to keep my GitHub contribution streak alive.
 
-## 📅 Quote for 2026-12-26
+## 📅 Quote for 2026-12-27
 
-> "If We Did All The Things We Are Capable Of, We Would Literally Astound Ourselves." — **Thomas A. Edison**
+> "Allah is the Greatest. I'm just the greatest boxer." — **Muhammad Ali**
 
 ---
 *Last updated automatically by GitHub Actions.*
